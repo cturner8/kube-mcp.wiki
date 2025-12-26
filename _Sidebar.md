@@ -1,4 +1,4 @@
-- [Home](https://github.com/cturner8/kube-mcp/wiki)
+- [Home](/)
 
 ## MCP Server
 
@@ -8,8 +8,8 @@
 
 ## Deployment
 
-- [Helm Install](https://github.com/cturner8/kube-mcp/wiki/Helm-Install)
-- [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC)
+- [Helm Install](/Helm-Install)
+- [RBAC](/RBAC)
 
 ## Troubleshooting
 
