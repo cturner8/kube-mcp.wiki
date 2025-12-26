@@ -13,7 +13,7 @@
 
 ## Troubleshooting
 
-- [Known-Issues-and-Limitations](https://github.com/cturner8/kube-mcp/wiki/Known-Issues-and-Limitations)
+- [Known Issues and Limitations](https://github.com/cturner8/kube-mcp/wiki/Known-Issues-and-Limitations)
 
 ## Development
 
