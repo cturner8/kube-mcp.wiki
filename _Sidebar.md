@@ -9,7 +9,7 @@
 
 ## Deployment
 
-- [Deployment Guide](https://github.com/cturner8/kube-mcp/wiki/Deployment-Guide)
+- [Helm Install](https://github.com/cturner8/kube-mcp/wiki/Helm-Install)
 - [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC)
 
 ## Development
