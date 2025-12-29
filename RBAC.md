@@ -1,0 +1,1 @@
+As kube-mcp is designed to run in-cluster, it can take advantage of the native Kubernetes RBAC system to provide granular resource access to add an additional layer of cluster protection against potentially dangerous API actions (on top of the ability to allow and disallow specific tools).
