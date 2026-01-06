@@ -11,11 +11,6 @@
 - [Configuration Options](https://github.com/cturner8/kube-mcp/wiki/Configuration-Options)
 - [MCP Tools](https://github.com/cturner8/kube-mcp/wiki/MCP-Tools)
 
-## Deployment
-
-- [Helm Install](https://github.com/cturner8/kube-mcp/wiki/Helm-Install)
-- [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC)
-
 ## Troubleshooting
 
 - [Limitations](https://github.com/cturner8/kube-mcp/wiki/Limitations)
