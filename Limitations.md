@@ -1,3 +1,5 @@
+## Helm deployment does not support Gateway API
+
 ## Limited coverage of Kubernetes API
 
 ## Limited to read-only MCP tools
