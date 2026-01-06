@@ -34,3 +34,7 @@ The following configuration options are available through CLI flag only and as s
 - `kubeconfig`: Used in combination with the `out-of-cluster` flag to specify a kube config file path. Defaults to `~/.kube/config`.
 
 ## Chart Deployment Configuration
+
+## Default Chart Configuration
+
+See [charts/kube-mcp/values.yaml](https://github.com/cturner8/kube-mcp/blob/main/charts/kube-mcp/values.yaml) for the default `values.yaml` configuration.
