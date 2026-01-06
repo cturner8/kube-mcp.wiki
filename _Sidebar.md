@@ -1,5 +1,10 @@
 - [Home](https://github.com/cturner8/kube-mcp/wiki)
 
+## Deployment
+
+- [Helm Install](https://github.com/cturner8/kube-mcp/wiki/Helm-Install)
+- [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC)
+
 ## MCP Server
 
 - [Authentication and Authorisation](https://github.com/cturner8/kube-mcp/wiki/Authentication-and-Authorisation)
@@ -13,7 +18,7 @@
 
 ## Troubleshooting
 
-- [Known Issues and Limitations](https://github.com/cturner8/kube-mcp/wiki/Known-Issues-and-Limitations)
+- [Limitations](https://github.com/cturner8/kube-mcp/wiki/Limitations)
 
 ## Development
 
