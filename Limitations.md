@@ -16,7 +16,7 @@ The following resources are **not yet supported**:
 
 - StatefulSets, DaemonSets, ReplicaSets
 - Jobs, CronJobs
-- Services (Gateway API)
+- Gateway API (Gateway, HTTPRoute, etc.)
 - Custom Resource Definitions (CRDs)
 - NetworkPolicies, StorageClasses
 - RBAC resources (Roles, RoleBindings, etc.)
