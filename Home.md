@@ -18,4 +18,4 @@ kube-mcp aims to overcome the following limitations of other Kubernetes MCP serv
 ## Troubleshooting
 
 - For feature requests or bugs: [kube-mcp/issues](https://github.com/cturner8/kube-mcp/issues)
-- [Limitations](https://github.com/cturner8/kube-mcp/wiki/Known-Issues-and-Limitations)
+- [Limitations](https://github.com/cturner8/kube-mcp/wiki/Limitations)
