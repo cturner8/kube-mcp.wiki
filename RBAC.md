@@ -137,14 +137,14 @@ After deployment, verify the ServiceAccount has the expected permissions:
 
 ```sh
 # Check the ClusterRole
-kubectl get clusterrole kube-mcp-chart -o yaml
+kubectl get clusterrole kube-mcp -o yaml
 
 # Check the ClusterRoleBinding
-kubectl get clusterrolebinding kube-mcp-chart -o yaml
+kubectl get clusterrolebinding kube-mcp -o yaml
 
-# Test specific permissions
-kubectl auth can-i list pods --as=system:serviceaccount:default:kube-mcp
-kubectl auth can-i get secrets --as=system:serviceaccount:default:kube-mcp
+# Test specific permissions (replace <namespace> with your deployment namespace)
+kubectl auth can-i list pods --as=system:serviceaccount:<namespace>:kube-mcp
+kubectl auth can-i get secrets --as=system:serviceaccount:<namespace>:kube-mcp
 ```
 
 ## Using an Existing ServiceAccount
