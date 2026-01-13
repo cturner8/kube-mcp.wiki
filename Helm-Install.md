@@ -36,7 +36,7 @@ mcp:
 
   # OIDC authentication configuration
   oidc:
-    issuerUrl: "https://login.microsoftonline.com/{tenant}/v2.0"
+    issuerUrl: "https://auth.example.com"
     clientId: "00000000-0000-0000-0000-000000000000"
     signingMethod: "RS256" # RS256 (default) or HS256
     scopes: "openid,profile,email"
@@ -78,6 +78,14 @@ helm install kube-mcp oci://ghcr.io/cturner8/kube-mcp-chart \
   --create-namespace \
   -f values.yaml
 ```
+
+> **Tip**: For reproducible deployments, pin to a specific chart version:
+>
+> ```sh
+> helm install kube-mcp oci://ghcr.io/cturner8/kube-mcp-chart --version 1.0.0 -f values.yaml
+> ```
+>
+> View available versions at [ghcr.io/cturner8/kube-mcp-chart](https://github.com/cturner8/kube-mcp/pkgs/container/kube-mcp-chart).
 
 ### Step 3: Verify the deployment
 
@@ -139,5 +147,5 @@ Verify your OIDC configuration:
 curl https://mcp.example.com/.well-known/oauth-protected-resource
 
 # Verify OIDC discovery
-curl https://login.microsoftonline.com/{tenant}/v2.0/.well-known/openid-configuration
+curl https://auth.example.com/.well-known/openid-configuration
 ```
