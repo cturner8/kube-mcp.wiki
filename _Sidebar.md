@@ -1,4 +1,5 @@
 - [Home](https://github.com/cturner8/kube-mcp/wiki)
+- [Getting Started](https://github.com/cturner8/kube-mcp/wiki/Getting-Started)
 
 ## Deployment
 
@@ -13,6 +14,7 @@
 
 ## Troubleshooting
 
+- [Troubleshooting](https://github.com/cturner8/kube-mcp/wiki/Troubleshooting)
 - [Limitations](https://github.com/cturner8/kube-mcp/wiki/Limitations)
 
 ## Development
