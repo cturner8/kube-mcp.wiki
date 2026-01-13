@@ -1,5 +1,3 @@
-## Helm chart development
-
 For helm chart development, run a helm install pointing to the local chart directory:
 
 ```sh

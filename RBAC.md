@@ -1,6 +1,4 @@
-# RBAC (Role-Based Access Control)
-
-Since kube-mcp runs in-cluster, it leverages Kubernetes' native RBAC system to provide **granular resource-level access control**. This adds an additional security layer on top of the MCP tool allow/disallow mechanism.
+Since kube-mcp runs in-cluster, it leverages Kubernetes' native Role Base Access Control (RBAC) system to provide **granular resource-level access control**. This adds an additional security layer on top of the MCP tool allow/disallow mechanism.
 
 ## How RBAC Works with kube-mcp
 

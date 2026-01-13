@@ -1,5 +1,3 @@
-# Troubleshooting
-
 This page covers common issues and their solutions when running kube-mcp.
 
 ## Deployment Issues

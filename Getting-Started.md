@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will help you get kube-mcp up and running and connected to your MCP client.
 
 ## What is kube-mcp?
