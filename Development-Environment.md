@@ -1,5 +1,3 @@
-# Development Environment
-
 This guide helps you set up a reliable development environment for kube-mcp. You can use the provided devcontainers or set things up manually.
 
 ## Requirements
