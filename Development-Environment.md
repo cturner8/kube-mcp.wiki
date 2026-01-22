@@ -67,8 +67,60 @@ Steps (VS Code):
 5. Ensure your kubeconfig points to the dev cluster you plan to use
    ```bash
    kubectl config get-contexts
-   kubectl config use-context <your-dev-context>
-   ```
+    kubectl config use-context <your-dev-context>
+    ```
+
+## Create a dev cluster
+
+If you don't have an existing Kubernetes cluster, you'll need to create a local one for development and testing. Choose the tool that best fits your workflow:
+
+### Using minikube
+
+[Minikube](https://minikube.sigs.k8s.io/) is the easiest option for beginners and is included in the `minikube` devcontainer. It creates a single-node Kubernetes cluster inside a VM or using Docker.
+
+**Quick start:**
+
+```bash
+minikube start --addons=dashboard,metrics-server,ingress
+```
+
+This enables the dashboard, metrics server for monitoring, and ingress controller – all useful for kube-mcp development.
+
+### Using kind
+
+[kind](https://kind.sigs.k8s.io/) (Kubernetes in Docker) is ideal if you're familiar with Docker and want a lightweight, multi-node cluster that works well in CI/CD pipelines.
+
+**Quick start with port forwarding for kube-mcp:**
+
+```bash
+cat <<EOF | kind create cluster --config=-
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+nodes:
+- role: control-plane
+  extraPortMappings:
+  - containerPort: 80
+    hostPort: 80
+    protocol: TCP
+  - containerPort: 443
+    hostPort: 443
+    protocol: TCP
+EOF
+```
+
+This configuration forwards HTTP and HTTPS ports, useful if you're testing kube-mcp behind an ingress.
+
+### Using k3d
+
+[k3d](https://k3d.io/) wraps k3s (lightweight Kubernetes) in Docker, offering a good balance between simplicity and features. It starts faster than minikube and is more configurable than basic kind setups.
+
+**Quick start:**
+
+```bash
+k3d cluster create kube-mcp-dev --port 8080:80@loadbalancer --port 8443:443@loadbalancer
+```
+
+This creates a cluster named `kube-mcp-dev` with load balancer port forwarding.
 
 ## Configuration for local development
 
@@ -111,8 +163,38 @@ go run . \
 - Helm: `helm version --short`
 - Cluster reachable: `kubectl get nodes`
 
-## Next steps
+## Understanding the codebase
 
-- Create a dev cluster: see **Create a dev cluster**.
-- Interact with the API: see **Working with the MCP API**.
-- Iterate on charts: see **Helm Development**.
+Before diving into development, familiarise yourself with the project structure:
+
+```
+kube-mcp/
+├── api/              # Go application source code
+│   ├── main.go       # Application entry point and server startup
+│   ├── config/       # Configuration management (CLI flags, environment variables)
+│   ├── server/       # HTTP server implementation and MCP protocol handlers
+│   ├── kubernetes/   # Kubernetes client setup and API interactions
+│   └── tools/        # MCP tool implementations (one file per tool)
+├── charts/           # Helm deployment configuration
+│   └── kube-mcp/     # Main Helm chart with templates and values
+├── .devcontainer/    # VS Code development container configurations
+│   ├── k8s/          # Devcontainer for connecting to existing clusters
+│   └── minikube/     # Devcontainer with embedded Minikube
+└── .github/workflows/ # GitHub Actions CI/CD automation
+    ├── test.yml      # Build and test workflow
+    ├── build.yml     # Container image build workflow
+    └── helm.yml      # Helm chart publication workflow
+```
+
+### Key directories
+
+- **api/** – Contains the Go application. Most development happens here. The entry point is `main.go`, which initialises the HTTP server and loads configuration.
+- **api/tools/** – Each MCP tool (e.g., `list_pods`, `get_deployment`) has its own file following a consistent implementation pattern.
+- **charts/** – Helm templates and values for deployment. Modify when changing deployment configuration or adding new Helm features.
+- **.devcontainer/** – Pre-configured development environments for VS Code. Contains both a standalone Minikube variant and a variant for connecting to existing clusters.
+- **.github/workflows/** – Automated testing and release workflows. Typically read-only during development, but useful to understand for CI/CD troubleshooting.
+
+### Next steps
+
+- Explore the `api/main.go` file to understand server initialisation and configuration loading.
+- Review `api/tools/` to see how MCP tools are implemented.
