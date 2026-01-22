@@ -22,5 +22,4 @@
 - [Development Environment](https://github.com/cturner8/kube-mcp/wiki/Development-Environment)
 - [Working with the MCP API](https://github.com/cturner8/kube-mcp/wiki/Working-with-the-MCP-API)
 - [Helm Development](https://github.com/cturner8/kube-mcp/wiki/Helm-Development)
-- [Debugging](https://github.com/cturner8/kube-mcp/wiki/Debugging)
 - [Release Process](https://github.com/cturner8/kube-mcp/wiki/Release-Process)
