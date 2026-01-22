@@ -34,9 +34,9 @@ Required values are marked in **bold**.
 
 > **See Also**:
 >
-> - [Authentication and Authorisation](https://github.com/cturner8/kube-mcp/wiki/Authentication-and-Authorisation) - Detailed authentication setup and OAuth2 configuration
-> - [MCP Tools](https://github.com/cturner8/kube-mcp/wiki/MCP-Tools) - Complete list of available tools for filtering
-> - [Debugging](https://github.com/cturner8/kube-mcp/wiki/Debugging) - Using log levels for troubleshooting
+> - [Authentication and Authorisation](./Authentication-and-Authorisation) - Detailed authentication setup and OAuth2 configuration
+> - [MCP Tools](./MCP-Tools) - Complete list of available tools for filtering
+> - [Debugging](./Debugging) - Using log levels for troubleshooting
 
 ### Configuration Examples
 
@@ -99,7 +99,7 @@ The following configuration options are available through CLI flag only and are 
 | `out-of-cluster` | Run outside a Kubernetes cluster using kubeconfig. Required for local development.              | `false` (in-cluster) |
 | `kubeconfig`     | Path to kubeconfig file when running with `--out-of-cluster`. Only used in out-of-cluster mode. | `~/.kube/config`     |
 
-> **Warning**: These flags should not be used in production Kubernetes deployments. The server automatically detects in-cluster configuration when running as a pod. See [Development Environment](https://github.com/cturner8/kube-mcp/wiki/Development-Environment) for local setup instructions.
+> **Warning**: These flags should not be used in production Kubernetes deployments. The server automatically detects in-cluster configuration when running as a pod. See [Development Environment](./Development-Environment) for local setup instructions.
 
 ## Chart Deployment Configuration
 

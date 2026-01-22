@@ -1,25 +1,25 @@
-- [Home](https://github.com/cturner8/kube-mcp/wiki)
-- [Getting Started](https://github.com/cturner8/kube-mcp/wiki/Getting-Started)
+- [Home]()
+- [Getting Started](./Getting-Started)
 
 ## Deployment
 
-- [Helm Install](https://github.com/cturner8/kube-mcp/wiki/Helm-Install)
-- [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC)
+- [Helm Install](./Helm-Install)
+- [RBAC](./RBAC)
 
 ## MCP Server
 
-- [Authentication and Authorisation](https://github.com/cturner8/kube-mcp/wiki/Authentication-and-Authorisation)
-- [Configuration Options](https://github.com/cturner8/kube-mcp/wiki/Configuration-Options)
-- [MCP Tools](https://github.com/cturner8/kube-mcp/wiki/MCP-Tools)
+- [Authentication and Authorisation](./Authentication-and-Authorisation)
+- [Configuration Options](./Configuration-Options)
+- [MCP Tools](./MCP-Tools)
 
 ## Troubleshooting
 
-- [Troubleshooting](https://github.com/cturner8/kube-mcp/wiki/Troubleshooting)
-- [Limitations](https://github.com/cturner8/kube-mcp/wiki/Limitations)
+- [Troubleshooting](./Troubleshooting)
+- [Limitations](./Limitations)
 
 ## Development
 
-- [Development Environment](https://github.com/cturner8/kube-mcp/wiki/Development-Environment)
-- [Working with the MCP API](https://github.com/cturner8/kube-mcp/wiki/Working-with-the-MCP-API)
-- [Helm Development](https://github.com/cturner8/kube-mcp/wiki/Helm-Development)
-- [Release Process](https://github.com/cturner8/kube-mcp/wiki/Release-Process)
+- [Development Environment](./Development-Environment)
+- [Working with the MCP API](./Working-with-the-MCP-API)
+- [Helm Development](./Helm-Development)
+- [Release Process](./Release-Process)

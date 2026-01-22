@@ -1,6 +1,6 @@
 This page documents all available tools exposed by the kube-mcp MCP server for interacting with Kubernetes clusters.
 
-> Most tools require Kubernetes API permissions, ensure RBAC access has been configured appropriately. See [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC) and [Configuration Options](https://github.com/cturner8/kube-mcp/wiki/Configuration-Options) for additional info.
+> Most tools require Kubernetes API permissions, ensure RBAC access has been configured appropriately. See [RBAC](./RBAC) and [Configuration Options](./Configuration-Options) for additional info.
 
 ## Default Tool Access
 
@@ -11,7 +11,7 @@ By default, the following tools are **disabled** to prevent exposure of sensitiv
 - `list_config_maps`
 - `list_secrets`
 
-To enable these tools, update the `mcp.tools.disallowed` and `rbac.rules` configuration. See [Configuration Options](https://github.com/cturner8/kube-mcp/wiki/Configuration-Options) and [RBAC](https://github.com/cturner8/kube-mcp/wiki/RBAC) for details.
+To enable these tools, update the `mcp.tools.disallowed` and `rbac.rules` configuration. See [Configuration Options](./Configuration-Options) and [RBAC](./RBAC) for details.
 
 ## Tools Reference
 
