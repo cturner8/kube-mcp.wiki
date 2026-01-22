@@ -16,3 +16,7 @@ helm install kube-mcp charts/kube-mcp \
     --values charts/kube-mcp/values.dev.yaml \
     --set ingress.enabled=true
 ```
+
+## See also
+
+- [Helm Install](./Helm-Install) - Learn how to deploy kube-mcp to production clusters using Helm
