@@ -7,6 +7,52 @@ The project uses GitHub Actions to automate releases:
 - **Container images**: Tagged with `v*` (e.g., `v0.0.1`) and published to `ghcr.io/cturner8/kube-mcp`
 - **Helm charts**: Tagged with `chart-v*` (e.g., `chart-v0.0.1`) and published to `ghcr.io/cturner8`
 
+## Pre-release checklist
+
+Before creating any release, ensure the following conditions are met to prevent common mistakes:
+
+- [ ] You are on the `main` branch
+  ```bash
+  git branch --show-current  # Should output: main
+  ```
+
+- [ ] Local `main` branch is up to date with the remote
+  ```bash
+  git fetch origin
+  git log --oneline main..origin/main  # Should show no output if up to date
+  ```
+
+- [ ] All changes are merged to `main`
+  - Verify all required pull requests have been merged
+  - Check that the latest commits in `main` are visible in GitHub
+  - Run: `git log main --oneline -5` to verify recent commits
+
+- [ ] Working directory is clean (no uncommitted changes)
+  ```bash
+  git status  # Should show: nothing to commit, working tree clean
+  ```
+
+- [ ] `charts/kube-mcp/Chart.yaml` versions are correct
+  - `version` field matches your intended Helm chart release (e.g., `0.0.2`)
+  - `appVersion` field matches your intended application/container image version (e.g., `0.0.2`)
+  - Both values follow semantic versioning (semver) format
+  - Run: `cat charts/kube-mcp/Chart.yaml | grep -E "^(version|appVersion)"`
+
+## Release Checklist
+
+Before pushing a release tag, verify:
+
+- [ ] `charts/kube-mcp/Chart.yaml` has correct `version` and `appVersion`
+- [ ] You're on the correct branch (typically `main`)
+
+## Version Numbering Guidelines
+
+Follow semantic versioning (semver):
+
+- **Major (x.0.0)**: Breaking changes to API, tools, or chart structure
+- **Minor (0.x.0)**: New features, new tools, backward-compatible changes
+- **Patch (0.0.x)**: Bug fixes, documentation updates
+
 ## Version Management in Chart.yaml
 
 Before creating a release, you **must** update the version numbers in `charts/kube-mcp/Chart.yaml`:
@@ -95,18 +141,3 @@ The `# renovate:` comment enables automatic updates of `appVersion` when new con
 6. Publish the release once ready.
 
 > The automated release is created in draft status to allow for review of generated release notes or to make any manual revisions.
-
-## Release Checklist
-
-Before pushing a release tag, verify:
-
-- [ ] `charts/kube-mcp/Chart.yaml` has correct `version` and `appVersion`
-- [ ] You're on the correct branch (typically `main`)
-
-## Version Numbering Guidelines
-
-Follow semantic versioning (semver):
-
-- **Major (x.0.0)**: Breaking changes to API, tools, or chart structure
-- **Minor (0.x.0)**: New features, new tools, backward-compatible changes
-- **Patch (0.0.x)**: Bug fixes, documentation updates
