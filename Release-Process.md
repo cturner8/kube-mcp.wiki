@@ -1,5 +1,3 @@
-# Release Process
-
 This guide covers how to create releases for both the container image and Helm chart.
 
 ## Overview
